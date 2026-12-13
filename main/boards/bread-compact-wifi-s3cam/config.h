@@ -301,6 +301,9 @@
 #define DISPLAY_SPI_MODE 0
 #endif
 
+#define DISPLAY_SDA_PIN GPIO_NUM_21
+#define DISPLAY_SCL_PIN GPIO_NUM_45
+#define DISPLAY_TYPE_SSD1306
 
 // A MCP Test: Control a lamp
 #define LAMP_GPIO GPIO_NUM_14
